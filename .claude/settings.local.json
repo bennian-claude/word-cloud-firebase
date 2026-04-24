@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(firebase --version)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(npm --version)",
+      "mcp__firebase__firebase_get_environment",
+      "mcp__firebase__firebase_list_projects",
+      "mcp__firebase__firebase_init",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
