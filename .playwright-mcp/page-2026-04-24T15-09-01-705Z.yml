@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - heading "文字雲產生器" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - generic [ref=e4]: 輸入文字 空格或換行分隔，重複出現的詞會更大
+    - textbox [ref=e5]: React Vue Angular TypeScript Firebase JavaScript Python Node.js Docker Kubernetes 雲端 資料庫 前端 後端 API DevOps HTML CSS Git Linux AWS GCP
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: 配色主題
+        - combobox [ref=e9] [cursor=pointer]:
+          - option "霓虹" [selected]
+          - option "粉彩"
+          - option "火焰"
+          - option "海洋"
+          - option "單色"
+      - generic [ref=e10]:
+        - generic [ref=e11]: 背景色
+        - textbox [ref=e12] [cursor=pointer]: "#16213e"
+      - generic [ref=e13]:
+        - generic [ref=e14]: 字型大小
+        - combobox [ref=e15] [cursor=pointer]:
+          - option "小"
+          - option "中" [selected]
+          - option "大"
+      - button "產生文字雲" [ref=e16] [cursor=pointer]
+      - button "清除" [ref=e17] [cursor=pointer]
+      - button "下載圖片" [ref=e18] [cursor=pointer]
+  - paragraph [ref=e21]: 詞語出現次數越多，在雲中顯示越大 · 點擊「產生文字雲」可重新隨機排列
